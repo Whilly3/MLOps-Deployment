@@ -1,0 +1,5 @@
+mlflow==1.28.0
+dvc==2.9.3
+kubernetes==24.2.0
+tensorflow-serving-api==2.9.0
+prometheus-client==0.14.1
